@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>KabuM</title>
+</head>
+<body>
+    <div class="container-geral">
+        <header class="headerclass">
+            <div class="trestraco-header">
+                <img src="../img/SeekPng.com_mobile-menu-icon-png_3321355.png">
+            </div>
+            <div class="kabumimg-header">
+                <img src="../img/kabum-logo.svg">
+            </div>
+            <div class="inputsearch-header">
+                <input type="text" placeholder="Busque aqui">
+            </div>
+            <div class="img-perfil">
+                <img src="../img/Lucas Paiva.jpg">
+            </div>
+            <div class="facalogin-header">
+                <span>Faça <b><a href="http://127.0.0.1:5500/Kabum-responsivel/Kabum%20NEW%2027-09%20senai/1.%20Login/index.html">LOGIN</a></b> ou</span>
+                <br>
+                <span>crie seu <b><a href="http://127.0.0.1:5500/Kabum-responsivel/Kabum%20NEW%2027-09%20senai/1.%20Login/index.html">CADASTRO</a></b></span>
+            </div>
+            <div class="flex1-headerend">
+                <a id="linkSacHeader" title="SAC" href="#" class="link-header">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconHeaderSupport" size="24">
+                        <g opacity="0.8">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M20.4175 7.08151H21.8906C23.0537 7.08151 24 8.02776 24 9.18901V12.0015C24 13.1646 23.0537 14.1109 21.8906 14.1109H20.4087C19.275 16.8334 16.9169 18.8234 14.1094 19.4909V20.4396C14.1094 21.6028 13.1631 22.549 12 22.549C10.8369 22.549 9.89062 21.6028 9.89062 20.4396C9.89062 19.2765 10.8431 18.3303 12.0138 18.3303C15.275 18.3303 18.195 16.2596 19.2806 13.1771L19.2837 13.169C19.7212 11.9621 19.8419 10.6296 19.6306 9.31464C19.5681 8.87464 19.4581 8.44714 19.3013 8.03089L19.2956 8.01526C18.3244 5.29089 15.8725 3.29401 13.0487 2.92589C10.3781 2.57589 7.76437 3.59714 6.0525 5.66026C4.31062 7.75964 3.81562 10.504 4.695 13.1903L4.99688 14.1128H2.10938C0.94625 14.1128 0 13.1665 0 12.0034V9.19089C0 8.02776 0.94625 7.08151 2.10938 7.08151H3.5575C3.90313 6.25901 4.37438 5.47964 4.96938 4.76276C6.9925 2.32464 10.0844 1.11339 13.2313 1.53276C16.4062 1.94526 19.165 4.10714 20.4175 7.08151ZM5.67188 16.9253V15.519C6.3125 15.519 6.85375 15.099 7.02312 14.5059C6.14937 13.3947 5.67188 12.0197 5.67188 10.5972C5.67188 7.10717 8.51062 4.26904 12 4.26904C15.4894 4.26904 18.3281 7.10717 18.3281 10.5972C18.3281 14.0865 15.4894 16.9253 12 16.9253H5.67188ZM15.5156 9.89404H14.1094V11.3003H15.5156V9.89404ZM9.89062 9.89404H8.48438V11.3003H9.89062V9.89404ZM12.7031 9.89404H11.2969V11.3003H12.7031V9.89404Z" fill="white">
+                            </path>
+                        </g>
+                    </svg>
+                </a>
+                <a id="linkFavoritosHeader" title="Favoritos" href="#" class="link-header">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconHeaderFavorites" size="20">
+                        <g opacity="0.8">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M24 6.1125C24 2.7375 21.225 0 17.775 0C15.15 0 12.9 1.6125 12 3.8625C11.1 1.6125 8.85 0 6.225 0C2.775 0 0 2.7375 0 6.1125C0 6.15 0 6.45 0 6.5625C0 12.8625 12.45 21 12.45 21C12.45 21 24 12.8625 24 6.5625C24 6.45 24 6.1875 24 6.1125Z" fill="white">
+                            </path>
+                        </g>
+                    </svg>
+                </a>
+                <a id="linkCarrinhoHeader" title="Carrinho" href="#" class="link-header">
+                    <svg width="20" height="20" viewBox="0 0 24 24" xmlns="https://www.w3.org/2000/svg" class="IconHeaderCart" size="20">
+                        <g opacity="0.8">
+                            <path d="M7.19975 19.2C5.8798 19.2 4.81184 20.28 4.81184 21.6C4.81184 22.92 5.8798 24 7.19975 24C8.51971 24 9.59967 22.92 9.59967 21.6C9.59967 20.28 8.51971 19.2 7.19975 19.2ZM0 0V2.4H2.39992L6.71977 11.508L5.09982 14.448C4.90783 14.784 4.79984 15.18 4.79984 15.6C4.79984 16.92 5.8798 18 7.19975 18H21.5993V15.6H7.70374C7.53574 15.6 7.40375 15.468 7.40375 15.3L7.43974 15.156L8.51971 13.2H17.4594C18.3594 13.2 19.1513 12.708 19.5593 11.964L23.8552 4.176C23.9542 3.99286 24.004 3.78718 23.9997 3.57904C23.9955 3.37089 23.9373 3.16741 23.8309 2.98847C23.7245 2.80952 23.5736 2.66124 23.3927 2.55809C23.2119 2.45495 23.0074 2.40048 22.7992 2.4H5.05183L3.92387 0H0ZM19.1993 19.2C17.8794 19.2 16.8114 20.28 16.8114 21.6C16.8114 22.92 17.8794 24 19.1993 24C20.5193 24 21.5993 22.92 21.5993 21.6C21.5993 20.28 20.5193 19.2 19.1993 19.2Z" fill="white">
+                            </path>
+                        </g>
+                    </svg>
+                </a>
+            </div>
+        </header>
+        <div class="navbar-container">
+            <div class="navbar-sub">
+                <nav class="navbar">
+                    <div class="navbar-config">
+                        <span>
+                            DEPARTAMENTOS
+                        </span>
+                        <svg width="12" height="12" viewBox="0 0 25 24" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconCollapseHeader">
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M0.0908203 16.909L2.27264 19.0908L12.0908 9.27264L21.909 19.0908L24.0908 16.909L12.0908 4.909L0.0908203 16.909Z" fill="#ffffff">
+
+                            </path>
+                        </svg>
+                    </div>
+                    <a href="#" id="monteoseupcMenuSuperior" class="ahref-navbar">
+                        Monte seu PC
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="ofertaDoDiaMenuSuperior" class="ahref-navbar">
+                        Oferta do Dia
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="lancamentosMenuSuperior" class="ahref-navbar">
+                        Lançamentos
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="promocaoPcGamerMenuSuperior" class="ahref-navbar">
+                        PC Gamer
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="openBoxMenuSuperior" class="ahref-navbar">
+                        OpenBox
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="sejaPrimeMenuSuperior" class="ahref-navbar">
+                        Seja Prime
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="cartaoKabumMenuSuperior" class="ahref-navbar">
+                        Cartão KaBuM!
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="appMenuSuperior" class="ahref-navbar">
+                        Baixe o App
+                    </a>
+                    <div class="navbar-traco">
+
+                    </div>
+                    <a href="#" id="giftCardMenuSuperior" class="ahref-navbar">
+                        Gift Card
+                    </a>
+                    <div class="navbar-traco">
+                                
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <div class="container-content">
+            <div class="bannerimg-content">
+                <img src="../img/banner_img.jpg">
+                <div class="barralaranja-content">
+                    <h1>SALDÃO NINJA</h1>
+                </div>
+            </div>
+            <div class="setembrotech-content">
+                <div class="pcgamercertox">
+                    <img src="../img/PC-Gamer-Certox-Stream-1029-AMD-Ryzen-5-5600g-8GB-RAM-Radeon-Vega-7-SSD-240GB-Linux_1694032094_m.jpg"><br>
+                    <span>PC Gamer Certox Stream 1029, AMD Ryzen 5 5600g, 8GB RAM, Radeon Vega 7, SSD 240GB - Linux</span>
+                    <p>R$ 3050,50</p>
+                    <h1>R$ 1.904,02</h1>
+                    <span>Á vista no PIX</span><br>
+                    <button class="buttoncomprar-content">
+                        <svg width="20" height="20" viewBox="0 0 23 22" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconCart">
+                            <path d="M7.09977 17.6C5.88981 17.6 4.91085 18.59 4.91085 19.8C4.91085 21.01 5.88981 22 7.09977 22C8.30973 22 9.2997 21.01 9.2997 19.8C9.2997 18.59 8.30973 17.6 7.09977 17.6ZM0.5 0V2.2H2.69992L6.65979 10.549L5.17484 13.244C4.99885 13.552 4.89985 13.915 4.89985 14.3C4.89985 15.51 5.88981 16.5 7.09977 16.5H20.2993V14.3H7.56176C7.40776 14.3 7.28677 14.179 7.28677 14.025L7.31977 13.893L8.30973 12.1H16.5044C17.3294 12.1 18.0554 11.649 18.4294 10.967L22.3672 3.828C22.458 3.66013 22.5037 3.47158 22.4998 3.28078C22.4959 3.08998 22.4426 2.90346 22.345 2.73943C22.2475 2.5754 22.1091 2.43947 21.9433 2.34492C21.7776 2.25037 21.5901 2.20044 21.3993 2.2H5.13084L4.09688 0H0.5ZM18.0994 17.6C16.8894 17.6 15.9105 18.59 15.9105 19.8C15.9105 21.01 16.8894 22 18.0994 22C19.3094 22 20.2993 21.01 20.2993 19.8C20.2993 18.59 19.3094 17.6 18.0994 17.6Z" fill="#ff6500">
+                            </path>
+                        </svg>
+                        COMPRAR
+                    </button>
+                </div>
+
+                <div class="smartv43pol">
+                    <img src="../img/smart-tv-43-polegadas-samsung-uhd-4k-3-hdmi-1-usb-bluetooth-wi-fi-gaming-hub-tela-sem-limites-alexa-built-in-un43cu7700gxzd_1687878205_m.jpg"><br>
+                    <span>Smart TV 43 Polegadas Samsung UHD 4K, 3 HDMI, 1 USB, Bluetooth, Wi-Fi, Gaming Hub, Tela sem limites, Alexa built in - UN43CU7700GXZD</span>
+                    <p>R$ 3050,50</p>
+                    <h1>R$ 1.839,99</h1>
+                    <span>Á vista no PIX</span><br>
+                    <button class="buttoncomprar-content">
+                        <svg width="20" height="20" viewBox="0 0 23 22" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconCart">
+                            <path d="M7.09977 17.6C5.88981 17.6 4.91085 18.59 4.91085 19.8C4.91085 21.01 5.88981 22 7.09977 22C8.30973 22 9.2997 21.01 9.2997 19.8C9.2997 18.59 8.30973 17.6 7.09977 17.6ZM0.5 0V2.2H2.69992L6.65979 10.549L5.17484 13.244C4.99885 13.552 4.89985 13.915 4.89985 14.3C4.89985 15.51 5.88981 16.5 7.09977 16.5H20.2993V14.3H7.56176C7.40776 14.3 7.28677 14.179 7.28677 14.025L7.31977 13.893L8.30973 12.1H16.5044C17.3294 12.1 18.0554 11.649 18.4294 10.967L22.3672 3.828C22.458 3.66013 22.5037 3.47158 22.4998 3.28078C22.4959 3.08998 22.4426 2.90346 22.345 2.73943C22.2475 2.5754 22.1091 2.43947 21.9433 2.34492C21.7776 2.25037 21.5901 2.20044 21.3993 2.2H5.13084L4.09688 0H0.5ZM18.0994 17.6C16.8894 17.6 15.9105 18.59 15.9105 19.8C15.9105 21.01 16.8894 22 18.0994 22C19.3094 22 20.2993 21.01 20.2993 19.8C20.2993 18.59 19.3094 17.6 18.0994 17.6Z" fill="#ff6500">
+                            </path>
+                        </svg>
+                        COMPRAR
+                    </button>
+                </div>
+
+                <div class="headsetsemfio">
+                    <img src="../img/headset-sem-fio-gamer-hyperx-cloud-stinger-core-7-1-hhss1c-ba-bk-g_1597936019_m.jpg"><br>
+                    <span>Headset Sem Fio Gamer HyperX Cloud Stinger Core Som Surround 7.1, Drivers 40mm - HHSS1C-BA-BK/G</span>
+                    <p>R$ 3050,50</p>
+                    <h1>R$ 449,99</h1>
+                    <span>Á vista no PIX</span><br>
+                    <button class="buttoncomprar-content">
+                        <svg width="20" height="20" viewBox="0 0 23 22" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconCart">
+                            <path d="M7.09977 17.6C5.88981 17.6 4.91085 18.59 4.91085 19.8C4.91085 21.01 5.88981 22 7.09977 22C8.30973 22 9.2997 21.01 9.2997 19.8C9.2997 18.59 8.30973 17.6 7.09977 17.6ZM0.5 0V2.2H2.69992L6.65979 10.549L5.17484 13.244C4.99885 13.552 4.89985 13.915 4.89985 14.3C4.89985 15.51 5.88981 16.5 7.09977 16.5H20.2993V14.3H7.56176C7.40776 14.3 7.28677 14.179 7.28677 14.025L7.31977 13.893L8.30973 12.1H16.5044C17.3294 12.1 18.0554 11.649 18.4294 10.967L22.3672 3.828C22.458 3.66013 22.5037 3.47158 22.4998 3.28078C22.4959 3.08998 22.4426 2.90346 22.345 2.73943C22.2475 2.5754 22.1091 2.43947 21.9433 2.34492C21.7776 2.25037 21.5901 2.20044 21.3993 2.2H5.13084L4.09688 0H0.5ZM18.0994 17.6C16.8894 17.6 15.9105 18.59 15.9105 19.8C15.9105 21.01 16.8894 22 18.0994 22C19.3094 22 20.2993 21.01 20.2993 19.8C20.2993 18.59 19.3094 17.6 18.0994 17.6Z" fill="#ff6500">
+                            </path>
+                        </svg>
+                        COMPRAR
+                    </button>
+                </div>
+
+                <div class="processadorintel">
+                    <img src="../img/processador-intel-core-i5-12400f-cache-xmb-xghz-xghz-max-turbo-lga-1700-bx8071512400f_1640094446_m.jpg"><br>
+                    <span>Processador Intel Core i5-12400F, 2.5GHz (4.4GHz Max Turbo), Cache 18MB, LGA 1700 - BX8071512400F</span>
+                    <p>R$ 3050,50</p>
+                    <h1>R$ 959,99</h1>
+                    <span>Á vista no PIX</span><br>
+                    <button class="buttoncomprar-content">
+                        <svg width="20" height="20" viewBox="0 0 23 22" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconCart">
+                            <path d="M7.09977 17.6C5.88981 17.6 4.91085 18.59 4.91085 19.8C4.91085 21.01 5.88981 22 7.09977 22C8.30973 22 9.2997 21.01 9.2997 19.8C9.2997 18.59 8.30973 17.6 7.09977 17.6ZM0.5 0V2.2H2.69992L6.65979 10.549L5.17484 13.244C4.99885 13.552 4.89985 13.915 4.89985 14.3C4.89985 15.51 5.88981 16.5 7.09977 16.5H20.2993V14.3H7.56176C7.40776 14.3 7.28677 14.179 7.28677 14.025L7.31977 13.893L8.30973 12.1H16.5044C17.3294 12.1 18.0554 11.649 18.4294 10.967L22.3672 3.828C22.458 3.66013 22.5037 3.47158 22.4998 3.28078C22.4959 3.08998 22.4426 2.90346 22.345 2.73943C22.2475 2.5754 22.1091 2.43947 21.9433 2.34492C21.7776 2.25037 21.5901 2.20044 21.3993 2.2H5.13084L4.09688 0H0.5ZM18.0994 17.6C16.8894 17.6 15.9105 18.59 15.9105 19.8C15.9105 21.01 16.8894 22 18.0994 22C19.3094 22 20.2993 21.01 20.2993 19.8C20.2993 18.59 19.3094 17.6 18.0994 17.6Z" fill="#ff6500">
+                            </path>
+                        </svg>
+                        COMPRAR
+                    </button>
+                </div>
+
+                <div class="monitorgamer">
+                    <img src="../img/monitor-gamer-lg-ultragear-27-full-hd-144hz-1ms-ips-hdmi-e-displayport-hdr-10-99-srgb-freesync-premium-vesa-27gn65r_1684763831_m.jpg"><br>
+                    <span>Monitor Gamer LG UltraGear 27 Full HD, 144Hz, 1ms, IPS, HDMI e DisplayPort, HDR 10, 99% sRGB, FreeSync Premium, VESA - 27GN65R</span>
+                    <p>R$ 3050,50</p>
+                    <h1>R$ 1.099,99</h1>
+                    <span>Á vista no PIX</span><br>
+                    <button class="buttoncomprar-content">
+                        <svg width="20" height="20" viewBox="0 0 23 22" fill="none" xmlns="https://www.w3.org/2000/svg" class="IconCart">
+                            <path d="M7.09977 17.6C5.88981 17.6 4.91085 18.59 4.91085 19.8C4.91085 21.01 5.88981 22 7.09977 22C8.30973 22 9.2997 21.01 9.2997 19.8C9.2997 18.59 8.30973 17.6 7.09977 17.6ZM0.5 0V2.2H2.69992L6.65979 10.549L5.17484 13.244C4.99885 13.552 4.89985 13.915 4.89985 14.3C4.89985 15.51 5.88981 16.5 7.09977 16.5H20.2993V14.3H7.56176C7.40776 14.3 7.28677 14.179 7.28677 14.025L7.31977 13.893L8.30973 12.1H16.5044C17.3294 12.1 18.0554 11.649 18.4294 10.967L22.3672 3.828C22.458 3.66013 22.5037 3.47158 22.4998 3.28078C22.4959 3.08998 22.4426 2.90346 22.345 2.73943C22.2475 2.5754 22.1091 2.43947 21.9433 2.34492C21.7776 2.25037 21.5901 2.20044 21.3993 2.2H5.13084L4.09688 0H0.5ZM18.0994 17.6C16.8894 17.6 15.9105 18.59 15.9105 19.8C15.9105 21.01 16.8894 22 18.0994 22C19.3094 22 20.2993 21.01 20.2993 19.8C20.2993 18.59 19.3094 17.6 18.0994 17.6Z" fill="#ff6500">
+                            </path>
+                        </svg>
+                        COMPRAR
+                    </button>
+                </div>
+            </div>
+            <div class="duasimgposbutton">
+                <div class="imgesquerda">
+                    <img src="../img/1222.webp">
+                </div>
+                <div class="imgdireita">
+                    <img src="../img/1106.webp">
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
